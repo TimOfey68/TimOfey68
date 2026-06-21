@@ -1,16 +1,35 @@
-## Hi there 👋
+Тимофей | AI-ассистенты и автоматизация для бизнеса
 
-<!--
-**TimOfey68/TimOfey68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю AI-ассистентов, RAG-системы, Telegram-ботов и решения для автоматизации бизнес-процессов.
 
-Here are some ideas to get you started:
+Мой фокус — практические задачи бизнеса: клиентский сервис, CRM, обработка обращений, работа с базами знаний, подготовка текстов, аналитика и автоматизация рутинных операций.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Чем могу быть полезен
+
+- AI-ассистенты для ответов по базе знаний компании
+- Telegram-боты для клиентского сервиса и внутренних процессов
+- RAG-системы: поиск по документам и генерация ответов на основе проверенных данных
+- Автоматизация процессов с помощью Python, n8n и AI-инструментов
+- Подготовка промптов, инструкций и сценариев работы с LLM
+- Анализ бизнес-процессов и поиск точек для внедрения ИИ
+
+Инструменты и технологии
+
+- ChatGPT / OpenAI
+- Python
+- n8n
+- RAG
+- Vector databases
+- Telegram Bots
+- CRM: Битрикс24, amoCRM
+- Prompt Engineering
+- Business Process Automation
+
+Портфолио
+
+Сейчас оформляю и публикую учебные и демонстрационные проекты по AI-ассистентам, RAG, Telegram-ботам и автоматизации бизнес-процессов.
+
+Контакты
+
+Telegram: @tim0fei
+Email: tfilimonoff@gmail.com
